@@ -1,0 +1,5 @@
+[
+  { "id": 1, "nombre": "Carlos Rodríguez", "licencia": "ATPL-COL-001", "horasVuelo": 3500, "estado": "activo" },
+  { "id": 2, "nombre": "Ana Martínez", "licencia": "ATPL-COL-002", "horasVuelo": 2800, "estado": "activo" },
+  { "id": 3, "nombre": "Luis Pérez", "licencia": "CPL-COL-003", "horasVuelo": 900, "estado": "inactivo" }
+]

@@ -1,0 +1,5 @@
+[
+  { "id": 1, "modelo": "Boeing 737-800", "matricula": "HK-4521", "capacidadMaxima": 189, "fabricante": "Boeing" },
+  { "id": 2, "modelo": "Airbus A320", "matricula": "HK-3305", "capacidadMaxima": 180, "fabricante": "Airbus" },
+  { "id": 3, "modelo": "Embraer E190", "matricula": "HK-2100", "capacidadMaxima": 114, "fabricante": "Embraer" }
+]

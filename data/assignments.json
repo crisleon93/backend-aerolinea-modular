@@ -1,0 +1,23 @@
+[
+  {
+    "idAsignacion": 1,
+    "idPiloto": 1,
+    "idAvion": 2,
+    "fechaVuelo": "2026-08-15",
+    "rutaAsignada": "BOG-MED"
+  },
+  {
+    "idAsignacion": 2,
+    "idPiloto": 2,
+    "idAvion": 1,
+    "fechaVuelo": "2026-08-16",
+    "rutaAsignada": "BOG-CLO"
+  },
+  {
+    "idAsignacion": 3,
+    "idPiloto": 1,
+    "idAvion": 2,
+    "fechaVuelo": "2026-08-20",
+    "rutaAsignada": "BOG-MED"
+  }
+]
